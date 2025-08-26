@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Check Out</h1>
+
+    <form>
+      <h3>Laptop</h3>
+      <input
+        placeholder="quantiyoflaptop"
+        type="number"
+        id="quantityoflaptop"
+      /><br />
+      <h3>Phone</h3>
+      <input
+        placeholder="quantityofphone"
+        type="number"
+        id="quantityofphone"
+      /><br />
+      <h3>Ps5</h3>
+      <input
+        placeholder="quantityofps5"
+        type="number"
+        id="quantityofps5"
+      /><br />
+      <h2 id="result">Total</h2>
+      <button onclick="solve()">Total</button>
+    </form>
+
+    <script>
+      function solve() {
+        let priceoflaptop = 100000;
+        let priceofphone = 50000;
+        let priceofps5 = 750000;
+
+        let quantityofphone = document.getElementById("quantityofphone").value;
+        let quantityoflaptop =
+          document.getElementById("quantityoflaptop").value;
+        let quantityofps5 = document.getElementById("quantityofps5").value;
+
+        let Total;
+        Total =
+          priceoflaptop * quantityoflaptop +
+          priceofphone * quantityofphone +
+          priceofps5 * quantityofps5;
+        console.log(Total);
+        alert("Total price is" + Total);
+        alert("Thanks for shopping with us");
+        console.log("Total price is " + Total);
+        document.getElementById("result").innerHTML = "Total is:" + Total;
+      }
+
+      let priceoflaptop = 100000;
+      let quantityoflaptop = 4;
+      let priceofphone = 50000;
+      let quantityofphone = 2;
+      let priceofps5 = 750000;
+      let quantityofps5 = 1;
+      console.log((totalPrice = priceoflaptop * quantityoflaptop));
+      console.log((totalPrice = priceofphone * quantityofphone));
+      console.log((totalPrice = priceofps5 * quantityofps5));
+      console.log(
+        (totalPrice =
+          priceoflaptop * quantityoflaptop +
+          priceofphone * quantityofphone +
+          priceofps5 * quantityofps5)
+      );
+      alert("Total price is" + totalPrice);
+      alert("Thanks for shopping with us");
+    </script>
+  </body>
+</html>

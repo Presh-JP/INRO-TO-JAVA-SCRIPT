@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <form>
+        <input placeholder="capital" type="number" id="capital" /><br />
+        <h2>interest</h2>
+        <input placeholder="interest" type="number" id="interest" /><br />
+        <h2>No Of Years</h2>
+        <input placeholder="years" type="number" id="years" />
+        <h2 id="result">Simple Interest</h2>
+        <button onclick="solve()">CALCULATE</button>
+      </form>
+    </div>
+
+    <script>
+      function solve() {
+        var capital = document.getElementById("capital").value;
+        var interest = document.getElementById("interest").value;
+        var years = document.getElementById("years").value;
+
+        var si;
+        si = (capital * interest * years) / 100;
+        console.log(si);
+        alert("The simple interest is" + si);
+
+        console.log("The simple interest is" + si);
+
+        document.getElementById("result").innerHTML = "Simple Interest:" + si;
+      }
+    </script>
+
+    <div class="container">
+      <form>
+        <input placeholder="capital" type="number" id="capital" /><br />
+        <h2>interest</h2>
+        <input placeholder="interest" type="number" id="interest" /><br />
+        <h2>No Of Years</h2>
+        <input placeholder="years" type="number" id="years" />
+        <h2 id="result">Compound Interest</h2>
+        <button onclick="solve()">CALCULATE</button>
+      </form>
+    </div>
+
+    <script>
+      function solve() {
+        var capital = document.getElementById("capital").value;
+        var interest = document.getElementById("interest").value;
+        var years = document.getElementById("years").value;
+
+        var ci;
+        ci = capital(1 + interest / 100) ** years;
+        console.log(ci);
+        alert("The compound is" + ci);
+        console.log("The compound is" + ci);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>ATM MACHINE</h1>
+      <input placeholder="Amount" type="number" id="Amount" />
+      <button type="button" onclick="solve()">Submit</button>
+      <p id="Done"></p>
+    </div>
+
+    <script>
+      function solve() {
+        let Amount = document.getElementById("Amount").value;
+        let Withdraw = "";
+
+        while (Amount >= 300000) {
+          Done = "withdraw";
+          console.log = "withdraw";
+        }
+        else if(Amount < 300000)
+        {
+          Done = "insuficiant funds";
+          console.log = "insuficiant funds";
+        }
+        document.getElementById("Done").innerHTML = Done;
+      }
+
+      /*
+            num = 3;
+
+            while (num < 5) {
+              num = num + 1;
+              console.log(num);
+            }
+      */
+      /*
+            age = 2;
+            while (age <= 17) {
+              console.log("you are" + age);
+              age = age + 1;
+            }
+              */
+    </script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Salary Calculator</h2>
+      <form>
+        <input placeholder="rate" type="number" id="rate" /><br />
+        <input placeholder="time" type="number" id="time" /><br />
+        <button onclick="solve()">ANSWER</button>
+      </form>
+    </div>
+
+    <script>
+      function solve() {
+        var rate = document.getElementById("rate").value;
+        var time = document.getElementById("time").value;
+
+        var sum;
+        sum = rate * time;
+        console.log(sum);
+        alert("The sum is" + sum);
+        console.log("The sum is" + sum);
+        document.getElementById("result").innerHTML = "sum" + sum;
+      }
+    </script>
+  </body>
+</html>

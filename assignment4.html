@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    .container {
+      padding: 3% 5%;
+      margin: auto;
+      box-shadow: 0 4px 12px;
+      max-width: 500px;
+      margin-top: 12%;
+      cursor: pointer;
+    }
+    h1 {
+      padding-bottom: 30px;
+      font-weight: bold;
+    }
+    input,
+    textarea {
+      padding: 5px 50px;
+      margin-bottom: 20px;
+      border: 1.5px solid;
+      border-radius: 5px;
+    }
+    button {
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1.5px solid;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <h1>TRANSPORTATION FARE</h1>
+      <input placeholder="Age" type="number" id="Input" /><br />
+      <button type="button" onclick="submit()">Submit</button>
+      <p id="charges"></p>
+    </div>
+
+    <script>
+      function submit() {
+        let Input = document.getElementById("Input").value;
+        let charges = "";
+
+        if (Input <= 12) {
+          charges = "Free";
+        }
+        if (Input >= 13 && Input <= 19) {
+          let Time = prompt("What is the time");
+          if (Time <= 5) {
+            charges = 200;
+          } else if (Time >= 5) {
+            charges = 150;
+          }
+        }
+        if (Input >= 20 && Input <= 59) {
+          charges = 500;
+        } else if (Input >= 60) {
+          charges = 250;
+        }
+        document.getElementById("charges").innerHTML = charges;
+      }
+    </script>
+  </body>
+</html>
